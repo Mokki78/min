@@ -129,7 +129,7 @@ nav {
 }
 
 .logo {
-  height: 80px;
+  height: 90px;
 }
 
 .banner-image {
@@ -201,9 +201,9 @@ nav {
   justify-content: center;
   align-items: center;
   margin: 0 auto;
-  padding-left: 200px;
-  padding-right: 200px;
-  gap: 100px;
+  padding-left: 250px;
+  padding-right: 250px;
+  gap: 200px;
 }
 
 .hero-text {
@@ -214,6 +214,10 @@ nav {
   margin-right: 150px;
   margin: 0 auto;
   gap: 50px;
+}
+
+.hero-img-baby {
+  width: 700px;
 }
 
 .hero-img {

@@ -8,15 +8,15 @@ export default function HeroPortrett() {
           alt="woman with light background"
         />
         <div className="hero-text">
-        <h1>Signature Portrett</h1>
+        <h1>Signatureportrett</h1>
        
-          <h3>
+          <p>
             Har du noen gang sett et portrett av en filmstjerne eller modell og
             tenkt: «Tenk om jeg kunne hatt slike bilder av meg selv»? Det kan
             du. Du trenger verken modellbakgrunn eller erfaring foran kamera.
             Min jobb er å guide deg gjennom hele prosessen og sørge for at du
             føler deg trygg, avslappet og flott foran kameraet.
-          </h3>
+          </p>
         </div>
       
       </section>

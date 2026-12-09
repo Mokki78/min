@@ -6,17 +6,16 @@ export default function HeroKontakt() {
       <section className="hero-container">
         <div className="hero-text">
           <h1>Kontakt</h1>
-          <h3>
-            Har du spørsmål, eller ønsker du å booke en fotografering? Jeg hører
-            gjerne fra deg! 
+          <p>
+            Har du spørsmål, eller ønsker du å booke en fotografering? 
             <br></br>
             <br></br>
-            Du kan ringe meg på 90 75 75 19 sende en e-post til
-              post@fotograf-ms.com eller fylle ut kontaktskjemaet nedenfor.
+            Du kan ringe meg på 90 75 75 19, sende en e-post til
+              post@fotograf-ms.com eller fylle ut kontaktskjemaet.
             <br></br>
             <br></br> 
             Jeg gleder meg til å høre fra deg!
-          </h3>
+          </p>
         </div>
         <ContactForm />
       

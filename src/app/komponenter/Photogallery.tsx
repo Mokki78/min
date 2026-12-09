@@ -3,7 +3,7 @@ import Image from "next/image";
 const images = [
   { src: "/home_galleri_2.jpg", alt: "Bildegalleri 1" },
   { src: "/home_galleri_3.jpg", alt: "Bildegalleri 1" },
-  { src: "/home_galleri_4.jpg", alt: "Bildegalleri 1" },
+  { src: "/nyfødt_baby_fotografering_familiebilder_vestfold_larvik_4.jpg", alt: "Bildegalleri 1" },
   { src: "/home_galleri_6.jpg", alt: "Bildegalleri 1" },
   { src: "/home_galleri_9.jpg", alt: "Bildegalleri 1" },
   { src: "/home_galleri_1.jpg", alt: "Bildegalleri 1" },

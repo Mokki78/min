@@ -105,7 +105,7 @@ export default function Baby() {
            <div className="flex justify-center">
           <div className="w-full max-w-md">
             <Image
-              src="/nyfødtfotografering_babyfotografering_barnefotograf_familiebilder_vestfold_telemark_sandefjord_stokke_larvik_tønsberg_porsgrunn_2.jpg"
+              src="/nyfodtfotografering_babyfotografering_larvik_sandefjord_vestfold.jpg"
               alt=""
               width={1200}
               height={1000}
